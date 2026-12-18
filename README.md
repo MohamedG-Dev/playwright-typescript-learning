@@ -1,1 +1,1 @@
-Refer ProjectInformatin.txt file for Learning Flow.
+Refer ProjectInformation.txt file for Learning Flow.
