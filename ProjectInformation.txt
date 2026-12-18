@@ -70,3 +70,5 @@ Learning Flow of this project: Refer "tests" folder
         04_UpdateBooking.spec.ts
         05_JSONSchemaValidation.spec.ts
         06_MockingNetworkInterception.spec.ts
+        07_Authentication.spec.ts
+        08_OAuth_Authentication.spec.ts
