@@ -1,0 +1,22 @@
+[
+  {
+    "name": "auth_session_admin",
+    "value": "authenticated",
+    "domain": "sdetqa.vercel.app",
+    "path": "/",
+    "expires": 1793612006,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "auth_session_user",
+    "value": "admin",
+    "domain": "sdetqa.vercel.app",
+    "path": "/",
+    "expires": 1793612006,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

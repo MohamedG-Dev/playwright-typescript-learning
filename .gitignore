@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Reports and artifacts
+/allure-report/
+/allure-results/
+/htmlReports/
+/jsonxmlReports/
+/traces/
+/videos/

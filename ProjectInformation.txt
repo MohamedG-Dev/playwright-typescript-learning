@@ -1,0 +1,72 @@
+urls to practice:
+    1. https://testautomationpractice.blogspot.com/p/playwrightpractice.html?m=1
+    2. https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+    3. https://demowebshop.tricentis.com/
+    4. https://www.w3schools.com/html/html_tables.asp
+    5. https://demoqa.com/automation-practice-form
+    6. https://practice.expandtesting.com/dynamic-table
+    7. Pagination & table: https://datatables.net/examples/core/basic_init/zero_configuration.html
+    8. https://blazedemo.com/
+    9. DataPickers: https://sdetqa.vercel.app/autoplay
+    10 Playwright Locators: https://sdetqa.vercel.app/pw-locators-demo-app
+    11. Filters in Locators: https://sdetqa.vercel.app/filters_practice
+    12. DataPickers: https://www.booking.com/
+                     https://www.dummyticket.com/dummy-ticket-for-visa-application/
+    13. https://www.saucedemo.com/
+    14. https://expired.badssl.com/
+    15. Drag and Drop example: https://demo.guru99.com/test/drag_drop.html
+    16. Scrolling exmaple: https://www.worldometers.info/geography/flags-of-the-world/
+    17. Infinite Scrolling: https://www.booksbykilo.in/new-books?pricerange=201to500
+    20. Frames: https://ui.vision/demo/webtest/frames/
+    21. Cookies, local storage, sessin storage: https://sdetqa.vercel.app/login_app
+    22. Videos Capturing: https://www.demoblaze.com/index.html
+
+    23. API Testing: https://restful-booker.herokuapp.com/apidoc/index.html#api-Booking-CreateBooking
+    
+Learning Flow of this project: Refer "tests" folder
+    1. FirstTest.spec.ts
+    2. PlaywrightLocators.spec.ts
+    3. CssLocator.spec.ts
+    4. XPathLocator.spec.ts
+    5. playwrightActions.spec.ts
+    6. Dropdown.spec.ts
+    7. autoSuggestDropdown.spec.ts
+    8. ComparingMethods.spec.ts
+    9. WebTables.spec.ts, DynamicWebTables.spec.ts
+    10. DataPickers.spec.ts
+    11. HandlingDialogs.spec.ts
+    12. BrowserContext.spec.ts
+    13. Emulation.spec.ts
+    14. AuthPop.spec.ts
+    15. TabsAndWindowsHandling.spec.ts
+    16. FileUploadAndDownload.spec.ts
+    17. HandleMouseKeyboardActions.spec.
+    18. HandleScrolling.spec.ts
+    19. HandleShadowDom.spec.ts
+    20. HandleFrames.spec.ts
+    21. SoftVsHardAssertions.spec.ts
+    22. AutoWaiting.spec.ts
+    23. Cookies.spec.ts
+    24. LocalStorage.spec.ts, local_storage.ts
+    25. session_storage.ts, 
+    26. DataDrivenTesting.spec.ts
+    27. GroupingDescribe.spec.ts
+        PlaywrightAnnotations.spec.ts
+        TestStepAnnotation.spec.ts
+        Hooks.spec.ts
+        Tags.spec.ts
+    28. CaptureScreenshots.spec.ts
+        CapturingVideos.spec.ts
+        TraceFiles.spec.ts
+    29. Reporting.spec.ts
+        CustomReporter.ts
+    30. POMTest.spec.ts
+        POMAssignment.spec.ts
+    
+    *******API Testing - FolderName: tests/api-tests/booker-api*******
+    31. 01_CreateBooking.spec.ts
+        02_CreateBookingFromJson.spec.ts
+        03_GetBookingIds.spec.ts
+        04_UpdateBooking.spec.ts
+        05_JSONSchemaValidation.spec.ts
+        06_MockingNetworkInterception.spec.ts
