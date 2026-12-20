@@ -72,3 +72,7 @@ Learning Flow of this project: Refer "tests" folder
         06_MockingNetworkInterception.spec.ts
         07_Authentication.spec.ts
         08_OAuth_Authentication.spec.ts
+
+    32. AccessbilityTesting.spec.ts
+        VisualTesting.spec.ts
+    33.
